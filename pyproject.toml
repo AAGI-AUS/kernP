@@ -13,6 +13,11 @@ authors = [
     { name = "Max Moldovan", email = "maksim.pashkevich@adelaide.edu.au" },
     { name = "Dino Sejdinovic", email = "dino.sejdinovic@adelaide.edu.au" },
 ]
+[project.urls]
+Homepage = "https://github.com/AAGI-AUS/kernP"
+Repository = "https://github.com/AAGI-AUS/kernP"
+Issues = "https://github.com/AAGI-AUS/kernP/issues"
+
 keywords = [
     "causal-inference",
     "kernel-methods",
